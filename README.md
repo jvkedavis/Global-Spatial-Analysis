@@ -56,7 +56,7 @@ These are **broad classifications based on depth and slope thresholds**, not a v
 
 ## Final project — Kelp in Hot Water
 
-[Kelp in Hot Water: A Global Conservation Atlas](https://mb5370-global-analysis.projects.earthengine.app/view/kelp-in-hot-water-a-global-conservation-atlas) is my MB5370 final project. The interactive Earth Engine app compares sea-surface temperature anomalies from June 2023 to May 2024 with mapped kelp habitat and marine protected areas in California, Tasmania, and southern Chile. The temperature layer shows approximate coastal exposure, and the kelp layer represents modelled habitat.
+[Kelp in Hot Water: A Global Conservation Atlas](https://github.com/jvkedavis/Kelp-in-Hot-Water) is my MB5370 final project. The interactive Earth Engine app compares sea-surface temperature anomalies from June 2023 to May 2024 with mapped kelp habitat and marine protected areas in California, Tasmania, and southern Chile. The temperature layer shows approximate coastal exposure, and the kelp layer represents modelled habitat.
 
 ## Running the scripts
 
