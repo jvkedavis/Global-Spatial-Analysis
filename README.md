@@ -39,6 +39,8 @@ An important limitation is that **coral/algae is a combined mapped habitat class
 
 ## Midnight Ocean Atlas
 
+[Launch Midnight Ocean Atlas](https://mb5370-global-analysis.projects.earthengine.app/view/midnight-ocean-atlas) · [Earth Engine source script](Deep_Ocean_Ecosystems.js)
+
 I was particularly interested in applying the mapping tools to marine environments, so I developed *Midnight Ocean Atlas* to explore how different deep-seafloor settings are distributed globally.
 
 The map uses NOAA ETOPO1 bathymetry and terrain slope to distinguish:
