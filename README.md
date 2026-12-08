@@ -54,6 +54,10 @@ I also included optional marine protected area outlines from the World Database 
 
 These are **broad classifications based on depth and slope thresholds**, not a validated global inventory of seafloor ecosystems. In particular, the potential submarine canyon layer identifies terrain meeting a simple set of criteria rather than confirmed canyons.
 
+## Final project — Kelp in Hot Water
+
+[Kelp in Hot Water: A Global Conservation Atlas](https://mb5370-global-analysis.projects.earthengine.app/view/kelp-in-hot-water-a-global-conservation-atlas) is my MB5370 final project. The interactive Earth Engine app compares sea-surface temperature anomalies from June 2023 to May 2024 with mapped kelp habitat and marine protected areas in California, Tasmania, and southern Chile. The temperature layer shows approximate coastal exposure, and the kelp layer represents modelled habitat.
+
 ## Running the scripts
 
 The scripts were written for the **Google Earth Engine Code Editor** at [code.earthengine.google.com](https://code.earthengine.google.com/), rather than for standalone JavaScript execution.
