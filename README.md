@@ -18,7 +18,22 @@ The exercises cover everything from filtering protected areas and analysing terr
 
 ## Workshop 4 — Allen Coral Atlas
 
-For this exercise, I asked which of ten island research stations had the greatest mapped area of coral/algae habitat within 800 m of the station. I used the Allen Coral Atlas benthic classification, selected the combined coral/algae category (class 15), buffered each station by 800 m, and calculated habitat area using pixel area and a regional sum at 5 m scale. The results were ranked and exported as a CSV.
+For this exercise, I asked which of ten island research stations had the greatest mapped area of coral/algae habitat within 800 m of the station. I used the Allen Coral Atlas benthic classification, selected the combined coral/algae category (class 15), buffered each station by 800 m, and calculated habitat area using pixel area and a regional sum at 5 m scale. The table below shows the Earth Engine results, rounded to two decimal places in hectares.
+
+| Rank | Research station | Mapped coral/algae habitat (ha) |
+| ---: | --- | ---: |
+| 1 | Low Isles | 40.46 |
+| 2 | Heron Island | 34.71 |
+| 3 | Orpheus Island | 19.74 |
+| 4 | One Tree Island | 17.16 |
+| 5 | Hamilton Island | 14.99 |
+| 6 | Lizard Island | 11.52 |
+| 7 | Lord Howe Island | 10.83 |
+| 8 | Lady Elliot Island | 8.64 |
+| 9 | Daydream Island | 3.66 |
+| 10 | Fitzroy Island | 0.74 |
+
+Low Isles had the largest mapped area within 800 m (40.46 ha), followed by Heron Island (34.71 ha). Fitzroy Island had the smallest mapped area (0.74 ha).
 
 An important limitation is that **coral/algae is a combined mapped habitat class**, so the results should not be interpreted as measurements of live coral cover. Some station coordinates are approximate, and an 800 m circular buffer is a spatial comparison rather than a measure of safe or practical snorkelling access.
 
